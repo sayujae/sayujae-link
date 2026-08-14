@@ -1,6 +1,6 @@
 # sayujae-link
 
-사유재 앱 다운로드 원링크(스마트 링크). `https://sayujae.co.kr` 에서 서비스.
+사유재 앱 다운로드 원링크(스마트 링크). `https://app.sayujae.com` 에서 서비스.
 
 방문자의 기기를 감지해 자동 분기한다:
 
@@ -14,6 +14,6 @@
 ## 구성
 
 - `index.html` — 페이지 전체(인라인 CSS/JS, 자기완결형)
-- `CNAME` — 커스텀 도메인(`sayujae.co.kr`)
+- `CNAME` — 커스텀 도메인(`app.sayujae.com`)
 
 인스타그램 프로모션용 단일 링크로 사용.
